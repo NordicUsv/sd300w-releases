@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.1.59",
+    "date": "2026-11-30",
+    "notes": "Stop logging holds I again and stops at the first text that is not a measurement line; the answer key S/M/N is sent again every 0.6 s for 9 s; the log shows the dongle's USB name, CTS/DSR/CD and unsent bytes"
+  },
+  {
     "version": "0.1.57",
     "date": "2026-11-11",
     "notes": "Stop logging is one press: one I, and another only after 1.5 s without a screen (it sent an I every 0.25 s until a known screen came, since measurement lines do not count as an answer, so I was in effect held)"
