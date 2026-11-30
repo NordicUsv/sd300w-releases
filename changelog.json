@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.1.60",
+    "date": "2026-11-30",
+    "notes": "Stop logging sends I every 80 ms (one every 250 ms took 12 s: the instrument only notices an I just after a measurement line); menu keys such as H for passive are sent again after 1 s without any answer (an H was lost and the menu timed out); the output buffer is no longer cleared when the instrument answers"
+  },
+  {
     "version": "0.1.59",
     "date": "2026-11-30",
     "notes": "Stop logging holds I again and stops at the first text that is not a measurement line; the answer key S/M/N is sent again every 0.6 s for 9 s; the log shows the dongle's USB name, CTS/DSR/CD and unsent bytes"

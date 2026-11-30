@@ -1,15 +1,15 @@
 {
-  "version": "0.1.59",
-  "notes": "Stop logging holds I again and stops at the first text that is not a measurement line; the answer key S/M/N is sent again every 0.6 s for 9 s; the log shows the dongle's USB name, CTS/DSR/CD and unsent bytes",
-  "pub_date": "2026-11-30T13:24:11.152Z",
+  "version": "0.1.60",
+  "notes": "Stop logging sends I every 80 ms (one every 250 ms took 12 s: the instrument only notices an I just after a measurement line); menu keys such as H for passive are sent again after 1 s without any answer (an H was lost and the menu timed out); the output buffer is no longer cleared when the instrument answers",
+  "pub_date": "2026-11-30T13:46:31.532Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/NordicUsv/sd300w-releases/main/windows/SD300W_0.1.59_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ2c5NFQ5N2dLRlZzNGNndzYxRUliaWhBS1l5cjNmODZscXNQbVNpVjcyTFJWWVg5QldsSVRpU0hjc25IWHJ2ZWFmMU13RDdiQ0RVTUVCUXIxY1JDYlMycWlDK3N5bVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ0OTg3CWZpbGU6U0QzMDBXXzAuMS41OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjU5Cms4N2xTd1hJNjJWbkJIZTFBaTZLeUZMNGlJY2VYUHEwQzZ3OXZwWXI2R1M3V2oxTTFjUW0xdWdVZVl0Z3hUTEZBYmVIQUw4RE9LU1FPRll6OWhHaUJnPT0K"
+      "url": "https://raw.githubusercontent.com/NordicUsv/sd300w-releases/main/windows/SD300W_0.1.60_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ2c5NFQ5N2dLRmJNQWZ6Q0xqeis3TGIxRSt3MHNYTTdZcjFRM0REQXE3K3Z5NU9DZzNKRHVnbno1RTBHdnZQLy8xSW9jRmJvODlVcmZ0dUp4ZU9Ba3UreHZMM1Z6M3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ2MzQyCWZpbGU6U0QzMDBXXzAuMS42MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjYwClZXakd5QXgyeEhTQ0QzcElIbTd1cGFnMm9yZE5HbEQrOC9uR2xWb0E4YXRRdUxsTGJjcGxvUzc3K2kzalk2dmdSQ1RYRVBiVFA2VWJJbWRtcUhha0JnPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://raw.githubusercontent.com/NordicUsv/sd300w-releases/main/macos/SD300W_0.1.59_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ2c5NFQ5N2dLRmJWcFZPSU82R0U4clpRQ1ZMZGp3YVZISUtjNEYwR2txREU2QUNQKy9jRFZ6MUtBZ0I3QnRkZjk0MHdjSFlObVcxQUltUis2YlFnMlhyUi9BL1VqSmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ0ODM0CWZpbGU6U0QzMDBXLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNTkKWEdZbzlSeFFaWTNocGVLK25RN2Q5NytMVTRPTTg0cUhwbCtCUktKSnNrU25FeDJrWWIvZkxteSttNkV0RXVLT2N3QlBPczlEcVVYL1hjTU1iVFk2QUE9PQo="
+      "url": "https://raw.githubusercontent.com/NordicUsv/sd300w-releases/main/macos/SD300W_0.1.60_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ2c5NFQ5N2dLRmVLaUZHYW9UT1BsbmIxYTR1UUdkRlFtSCtwQkVqVlR6bUhwOStpSHNEaWdxSUYydWNxNFBoYVdKMTZmQlNzQnFpUmRpSU1JY2VEZFpnSTF3UlIyMVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ2MjU3CWZpbGU6U0QzMDBXLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjAKdkhNNzQ5MEhZakk2cTYvVkZ2aHllQWRkK2gyalNJL1FISWgyTXdjY2NjNTNPRXhENTY1Vkx6NFBuNTI5QlZva0NFTFVsMHF0cFFzekNQSlk0UmQvQWc9PQo="
     }
   }
 }
